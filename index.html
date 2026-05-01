@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUXE Fashion - Premium Clothing Store with the latest trends in fashion">
+    <title>LUXE Fashion | Premium Clothing Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-content">
+            <span><i class="fas fa-truck"></i> Free Shipping on Orders Over $100</span>
+            <span><i class="fas fa-percent"></i> Use Code LUXE20 for 20% Off</span>
+            <span><i class="fas fa-undo"></i> 30-Day Returns Policy</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <a href="#" class="logo">
+                <span class="logo-text">LUXE</span>
+                <span class="logo-tagline">FASHION</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#shop" class="nav-link">Shop <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-column">
+                                <h4>Women</h4>
+                                <ul>
+                                    <li><a href="#shop" data-category="women-dresses">Dresses</a></li>
+                                    <li><a href="#shop" data-category="women-tops">Tops & Blouses</a></li>
+                                    <li><a href="#shop" data-category="women-pants">Pants & Jeans</a></li>
+                                    <li><a href="#shop" data-category="women-outerwear">Outerwear</a></li>
+                                    <li><a href="#shop" data-category="women-activewear">Activewear</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Men</h4>
+                                <ul>
+                                    <li><a href="#shop" data-category="men-shirts">Shirts</a></li>
+                                    <li><a href="#shop" data-category="men-tshirts">T-Shirts</a></li>
+                                    <li><a href="#shop" data-category="men-pants">Pants & Jeans</a></li>
+                                    <li><a href="#shop" data-category="men-outerwear">Outerwear</a></li>
+                                    <li><a href="#shop" data-category="men-suits">Suits & Blazers</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Accessories</h4>
+                                <ul>
+                                    <li><a href="#shop" data-category="bags">Bags & Purses</a></li>
+                                    <li><a href="#shop" data-category="jewelry">Jewelry</a></li>
+                                    <li><a href="#shop" data-category="watches">Watches</a></li>
+                                    <li><a href="#shop" data-category="sunglasses">Sunglasses</a></li>
+                                    <li><a href="#shop" data-category="belts">Belts & Scarves</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column mega-menu-featured">
+                                <h4>Featured</h4>
+                                <div class="mega-menu-image">
+                                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=300&h=200&fit=crop" alt="New Collection">
+                                    <div class="mega-menu-overlay">
+                                        <span>New Arrivals</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#new-arrivals" class="nav-link">New Arrivals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sale" class="nav-link sale-link">Sale</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#lookbook" class="nav-link">Lookbook</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="header-action-btn search-btn" id="searchBtn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="header-action-btn account-btn" id="accountBtn" aria-label="Account">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="header-action-btn wishlist-btn" id="wishlistBtn" aria-label="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge wishlist-count">0</span>
+                </button>
+                <button class="header-action-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <button class="search-close" id="searchClose">&times;</button>
+            <h2>What are you looking for?</h2>
+            <div class="search-input-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Search products..." autocomplete="off">
+                <button class="search-submit"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="search-suggestions" id="searchSuggestions">
+                <h4>Popular Searches</h4>
+                <div class="suggestion-tags">
+                    <span class="suggestion-tag" data-search="dress">Dresses</span>
+                    <span class="suggestion-tag" data-search="jacket">Jackets</span>
+                    <span class="suggestion-tag" data-search="jeans">Jeans</span>
+                    <span class="suggestion-tag" data-search="shirt">Shirts</span>
+                    <span class="suggestion-tag" data-search="accessories">Accessories</span>
+                </div>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&h=1080&fit=crop')">
+                <div class="hero-content">
+                    <span class="hero-subtitle animate-text">New Season Collection</span>
+                    <h1 class="hero-title animate-text">Elevate Your Style</h1>
+                    <p class="hero-description animate-text">Discover the latest trends in fashion with our curated collection of premium clothing and accessories.</p>
+                    <div class="hero-buttons animate-text">
+                        <a href="#shop" class="btn btn-primary">Shop Collection</a>
+                        <a href="#lookbook" class="btn btn-outline">View Lookbook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1920&h=1080&fit=crop')">
+                <div class="hero-content">
+                    <span class="hero-subtitle animate-text">Limited Edition</span>
+                    <h1 class="hero-title animate-text">Summer Essentials</h1>
+                    <p class="hero-description animate-text">Light fabrics, bold colors, and timeless designs for the perfect summer wardrobe.</p>
+                    <div class="hero-buttons animate-text">
+                        <a href="#shop" class="btn btn-primary">Explore Now</a>
+                        <a href="#sale" class="btn btn-outline">View Sale</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1920&h=1080&fit=crop')">
+                <div class="hero-content">
+                    <span class="hero-subtitle animate-text">Exclusive Deals</span>
+                    <h1 class="hero-title animate-text">Up to 50% Off</h1>
+                    <p class="hero-description animate-text">Don't miss our biggest sale of the season. Premium quality at unbeatable prices.</p>
+                    <div class="hero-buttons animate-text">
+                        <a href="#sale" class="btn btn-primary">Shop Sale</a>
+                        <a href="#new-arrivals" class="btn btn-outline">New Arrivals</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-controls">
+            <button class="hero-prev"><i class="fas fa-chevron-left"></i></button>
+            <div class="hero-dots">
+                <span class="hero-dot active"></span>
+                <span class="hero-dot"></span>
+                <span class="hero-dot"></span>
+            </div>
+            <button class="hero-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Browse By</span>
+                <h2 class="section-title">Categories</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="women">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&h=800&fit=crop" alt="Women's Collection">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Women</h3>
+                        <span>150+ Products</span>
+                        <a href="#shop" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card" data-category="men">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=800&fit=crop" alt="Men's Collection">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Men</h3>
+                        <span>120+ Products</span>
+                        <a href="#shop" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card" data-category="accessories">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?w=600&h=800&fit=crop" alt="Accessories">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Accessories</h3>
+                        <span>80+ Products</span>
+                        <a href="#shop" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card category-wide" data-category="new">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=1200&h=400&fit=crop" alt="New Arrivals">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>New Arrivals</h3>
+                        <span>Fresh styles every week</span>
+                        <a href="#new-arrivals" class="category-link">Discover <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Collection</span>
+                <h2 class="section-title">Featured Products</h2>
+            </div>
+
+            <!-- Filter & Sort Bar -->
+            <div class="shop-controls">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="women">Women</button>
+                    <button class="filter-tab" data-filter="men">Men</button>
+                    <button class="filter-tab" data-filter="accessories">Accessories</button>
+                    <button class="filter-tab" data-filter="sale">On Sale</button>
+                </div>
+                <div class="shop-actions">
+                    <div class="sort-dropdown">
+                        <select id="sortSelect">
+                            <option value="featured">Featured</option>
+                            <option value="newest">Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Top Rated</option>
+                        </select>
+                    </div>
+                    <button class="filter-toggle-btn" id="filterToggle">
+                        <i class="fas fa-sliders-h"></i> Filters
+                    </button>
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid"><i class="fas fa-th"></i></button>
+                        <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Filters Panel -->
+            <div class="filters-panel" id="filtersPanel">
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <div class="price-range-slider">
+                        <input type="range" id="priceMin" min="0" max="500" value="0">
+                        <input type="range" id="priceMax" min="0" max="500" value="500">
+                    </div>
+                    <div class="price-inputs">
+                        <span>$<span id="priceMinValue">0</span></span>
+                        <span>-</span>
+                        <span>$<span id="priceMaxValue">500</span></span>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Size</h4>
+                    <div class="size-filters">
+                        <label class="size-checkbox"><input type="checkbox" value="XS"> XS</label>
+                        <label class="size-checkbox"><input type="checkbox" value="S"> S</label>
+                        <label class="size-checkbox"><input type="checkbox" value="M"> M</label>
+                        <label class="size-checkbox"><input type="checkbox" value="L"> L</label>
+                        <label class="size-checkbox"><input type="checkbox" value="XL"> XL</label>
+                        <label class="size-checkbox"><input type="checkbox" value="XXL"> XXL</label>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Color</h4>
+                    <div class="color-filters">
+                        <button class="color-btn" data-color="black" style="background: #000"></button>
+                        <button class="color-btn" data-color="white" style="background: #fff"></button>
+                        <button class="color-btn" data-color="gray" style="background: #808080"></button>
+                        <button class="color-btn" data-color="navy" style="background: #1a237e"></button>
+                        <button class="color-btn" data-color="red" style="background: #c62828"></button>
+                        <button class="color-btn" data-color="green" style="background: #2e7d32"></button>
+                        <button class="color-btn" data-color="beige" style="background: #d7ccc8"></button>
+                        <button class="color-btn" data-color="pink" style="background: #f48fb1"></button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Availability</h4>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="inStockOnly"> In Stock Only
+                    </label>
+                </div>
+                <div class="filter-actions">
+                    <button class="btn btn-secondary" id="clearFilters">Clear All</button>
+                    <button class="btn btn-primary" id="applyFilters">Apply Filters</button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+
+            <div class="load-more-wrapper">
+                <button class="btn btn-outline load-more-btn" id="loadMoreBtn">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals" id="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Just Landed</span>
+                <h2 class="section-title">New Arrivals</h2>
+            </div>
+            <div class="arrivals-slider" id="arrivalsSlider">
+                <!-- New arrivals will be loaded dynamically -->
+            </div>
+            <div class="slider-controls">
+                <button class="slider-prev" data-slider="arrivals"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-next" data-slider="arrivals"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="promo-content">
+            <div class="promo-text">
+                <span class="promo-label">Limited Time Offer</span>
+                <h2>Get 20% Off Your First Order</h2>
+                <p>Sign up for our newsletter and receive an exclusive discount code.</p>
+                <form class="promo-form" id="promoForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=400&fit=crop" alt="Promo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sale Section -->
+    <section class="sale-section" id="sale">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Special Offers</span>
+                <h2 class="section-title">On Sale</h2>
+            </div>
+            <div class="countdown-timer" id="saleCountdown">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+            <div class="sale-products-grid" id="saleProductsGrid">
+                <!-- Sale products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section class="lookbook" id="lookbook">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Style Inspiration</span>
+                <h2 class="section-title">Lookbook</h2>
+            </div>
+            <div class="lookbook-grid">
+                <div class="lookbook-item large">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=1000&fit=crop" alt="Lookbook 1">
+                    <div class="lookbook-overlay">
+                        <span class="lookbook-tag">Street Style</span>
+                        <h3>Urban Chic</h3>
+                        <a href="#shop" class="btn btn-white">Shop The Look</a>
+                    </div>
+                    <div class="lookbook-hotspots">
+                        <div class="hotspot" style="top: 30%; left: 45%;" data-product="1">
+                            <span class="hotspot-pulse"></span>
+                            <div class="hotspot-popup">
+                                <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=80&h=80&fit=crop" alt="Product">
+                                <div class="hotspot-info">
+                                    <span class="hotspot-name">Classic Blazer</span>
+                                    <span class="hotspot-price">$189</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=400&fit=crop" alt="Lookbook 2">
+                    <div class="lookbook-overlay">
+                        <span class="lookbook-tag">Summer</span>
+                        <h3>Beach Ready</h3>
+                        <a href="#shop" class="btn btn-white">Shop The Look</a>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&h=400&fit=crop" alt="Lookbook 3">
+                    <div class="lookbook-overlay">
+                        <span class="lookbook-tag">Evening</span>
+                        <h3>Elegant Night</h3>
+                        <a href="#shop" class="btn btn-white">Shop The Look</a>
+                    </div>
+                </div>
+                <div class="lookbook-item wide">
+                    <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=1200&h=500&fit=crop" alt="Lookbook 4">
+                    <div class="lookbook-overlay">
+                        <span class="lookbook-tag">Casual</span>
+                        <h3>Weekend Vibes</h3>
+                        <a href="#shop" class="btn btn-white">Shop The Look</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>Free shipping on all orders over $100. Express delivery available.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy. No questions asked.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>Your payment information is processed securely.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Contact us anytime for assistance with your order.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What They Say</span>
+                <h2 class="section-title">Customer Reviews</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely love the quality of clothes from LUXE! The fit is perfect and the materials are top-notch. Will definitely be a returning customer."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Sarah M.">
+                        <div>
+                            <h4>Sarah M.</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Fast shipping and excellent customer service. The dress I ordered exceeded my expectations. The attention to detail is remarkable!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="Michael R.">
+                        <div>
+                            <h4>Michael R.</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"LUXE has become my go-to for all fashion needs. Their collection is always on-trend and the prices are reasonable for the quality you get."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop" alt="Emily K.">
+                        <div>
+                            <h4>Emily K.</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials-controls">
+                <button class="slider-prev" data-slider="testimonials"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-next" data-slider="testimonials"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="instagram-feed">
+        <div class="container-fluid">
+            <div class="section-header">
+                <span class="section-subtitle">@luxefashion</span>
+                <h2 class="section-title">Follow Us on Instagram</h2>
+            </div>
+            <div class="instagram-grid">
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=300&h=300&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=300&h=300&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=300&h=300&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=300&h=300&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-subtitle">Get In Touch</span>
+                        <h2 class="section-title">Contact Us</h2>
+                    </div>
+                    <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Fashion Street, New York, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@luxefashion.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="">Select a topic</option>
+                                <option value="order">Order Inquiry</option>
+                                <option value="returns">Returns & Exchanges</option>
+                                <option value="product">Product Information</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Be the first to know about new collections, exclusive offers, and fashion tips.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">LUXE</span>
+                        <span class="logo-tagline">FASHION</span>
+                    </a>
+                    <p>Discover the latest trends in fashion with our curated collection of premium clothing and accessories.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#shop">Shop All</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#sale">Sale</a></li>
+                        <li><a href="#lookbook">Lookbook</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, New York, NY 10001</li>
+                        <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@luxefashion.com</li>
+                    </ul>
+                    <div class="payment-methods">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/100px-Visa_Inc._logo.svg.png" alt="Visa">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/100px-Mastercard-logo.svg.png" alt="Mastercard">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/100px-PayPal.svg.png" alt="PayPal">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/50px-Apple_logo_black.svg.png" alt="Apple Pay">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUXE Fashion. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart (<span id="cartItemCount">0</span>)</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded dynamically -->
+        </div>
+        <div class="cart-empty" id="cartEmpty">
+            <i class="fas fa-shopping-bag"></i>
+            <p>Your cart is empty</p>
+            <a href="#shop" class="btn btn-primary" id="continueShopping">Continue Shopping</a>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="cart-shipping">
+                <span>Shipping</span>
+                <span id="cartShipping">Calculated at checkout</span>
+            </div>
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+            <a href="#shop" class="cart-continue">Continue Shopping</a>
+        </div>
+    </div>
+
+    <!-- Wishlist Sidebar -->
+    <div class="wishlist-sidebar" id="wishlistSidebar">
+        <div class="wishlist-header">
+            <h3>Wishlist (<span id="wishlistItemCount">0</span>)</h3>
+            <button class="wishlist-close" id="wishlistClose">&times;</button>
+        </div>
+        <div class="wishlist-items" id="wishlistItems">
+            <!-- Wishlist items will be loaded dynamically -->
+        </div>
+        <div class="wishlist-empty" id="wishlistEmpty">
+            <i class="fas fa-heart"></i>
+            <p>Your wishlist is empty</p>
+            <a href="#shop" class="btn btn-primary">Browse Products</a>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="quick-view-content">
+            <button class="quick-view-close" id="quickViewClose">&times;</button>
+            <div class="quick-view-grid">
+                <div class="quick-view-gallery">
+                    <div class="quick-view-main-image">
+                        <img src="" alt="" id="quickViewMainImage">
+                        <div class="image-zoom-lens"></div>
+                    </div>
+                    <div class="quick-view-thumbnails" id="quickViewThumbnails">
+                        <!-- Thumbnails will be loaded dynamically -->
+                    </div>
+                </div>
+                <div class="quick-view-info">
+                    <span class="product-category" id="quickViewCategory"></span>
+                    <h2 id="quickViewTitle"></h2>
+                    <div class="product-rating" id="quickViewRating">
+                        <!-- Rating will be loaded dynamically -->
+                    </div>
+                    <div class="product-price" id="quickViewPrice"></div>
+                    <p class="product-description" id="quickViewDescription"></p>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Color</label>
+                            <div class="color-options" id="quickViewColors">
+                                <!-- Colors will be loaded dynamically -->
+                            </div>
+                        </div>
+                        <div class="option-group">
+                            <label>Size</label>
+                            <div class="size-options" id="quickViewSizes">
+                                <!-- Sizes will be loaded dynamically -->
+                            </div>
+                            <a href="#" class="size-guide-link" id="sizeGuideLink">Size Guide</a>
+                        </div>
+                        <div class="option-group">
+                            <label>Quantity</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" id="qtyMinus">-</button>
+                                <input type="number" value="1" min="1" max="10" id="quickViewQty">
+                                <button class="qty-btn plus" id="qtyPlus">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-stock" id="quickViewStock">
+                        <!-- Stock status will be loaded dynamically -->
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-primary btn-full add-to-cart-btn" id="quickViewAddToCart">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-outline wishlist-add-btn" id="quickViewAddToWishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-truck"></i>
+                            <span>Free shipping on orders over $100</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-undo"></i>
+                            <span>30-day return policy</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure checkout</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Size Guide Modal -->
+    <div class="size-guide-modal" id="sizeGuideModal">
+        <div class="size-guide-content">
+            <button class="size-guide-close" id="sizeGuideClose">&times;</button>
+            <h2>Size Guide</h2>
+            <div class="size-guide-tabs">
+                <button class="size-tab active" data-tab="women">Women</button>
+                <button class="size-tab" data-tab="men">Men</button>
+            </div>
+            <div class="size-guide-table" id="sizeGuideTable">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Size</th>
+                            <th>US</th>
+                            <th>UK</th>
+                            <th>EU</th>
+                            <th>Bust (in)</th>
+                            <th>Waist (in)</th>
+                            <th>Hips (in)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>XS</td>
+                            <td>0-2</td>
+                            <td>4-6</td>
+                            <td>32-34</td>
+                            <td>31-32</td>
+                            <td>24-25</td>
+                            <td>34-35</td>
+                        </tr>
+                        <tr>
+                            <td>S</td>
+                            <td>4-6</td>
+                            <td>8-10</td>
+                            <td>36-38</td>
+                            <td>33-34</td>
+                            <td>26-27</td>
+                            <td>36-37</td>
+                        </tr>
+                        <tr>
+                            <td>M</td>
+                            <td>8-10</td>
+                            <td>12-14</td>
+                            <td>40-42</td>
+                            <td>35-36</td>
+                            <td>28-29</td>
+                            <td>38-39</td>
+                        </tr>
+                        <tr>
+                            <td>L</td>
+                            <td>12-14</td>
+                            <td>16-18</td>
+                            <td>44-46</td>
+                            <td>37-39</td>
+                            <td>30-32</td>
+                            <td>40-42</td>
+                        </tr>
+                        <tr>
+                            <td>XL</td>
+                            <td>16-18</td>
+                            <td>20-22</td>
+                            <td>48-50</td>
+                            <td>40-42</td>
+                            <td>33-35</td>
+                            <td>43-45</td>
+                        </tr>
+                        <tr>
+                            <td>XXL</td>
+                            <td>20-22</td>
+                            <td>24-26</td>
+                            <td>52-54</td>
+                            <td>43-45</td>
+                            <td>36-38</td>
+                            <td>46-48</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="size-guide-tips">
+                <h4>How to Measure</h4>
+                <ul>
+                    <li><strong>Bust:</strong> Measure around the fullest part of your bust</li>
+                    <li><strong>Waist:</strong> Measure around your natural waistline</li>
+                    <li><strong>Hips:</strong> Measure around the fullest part of your hips</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Account Modal -->
+    <div class="account-modal" id="accountModal">
+        <div class="account-modal-content">
+            <button class="account-close" id="accountClose">&times;</button>
+            <div class="account-tabs">
+                <button class="account-tab active" data-tab="login">Login</button>
+                <button class="account-tab" data-tab="register">Register</button>
+            </div>
+            <div class="account-form-wrapper">
+                <form class="account-form login-form active" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe"> Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                    <div class="social-login">
+                        <p>Or login with</p>
+                        <div class="social-login-buttons">
+                            <button type="button" class="social-btn google"><i class="fab fa-google"></i> Google</button>
+                            <button type="button" class="social-btn facebook"><i class="fab fa-facebook-f"></i> Facebook</button>
+                        </div>
+                    </div>
+                </form>
+                <form class="account-form register-form" id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="registerFirstName">First Name</label>
+                            <input type="text" id="registerFirstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="registerLastName">Last Name</label>
+                            <input type="text" id="registerLastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Password</label>
+                        <input type="password" id="registerPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerConfirmPassword">Confirm Password</label>
+                        <input type="password" id="registerConfirmPassword" required>
+                    </div>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="newsletter" checked> Subscribe to newsletter
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms" required> I agree to the <a href="#">Terms & Conditions</a>
+                    </label>
+                    <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
